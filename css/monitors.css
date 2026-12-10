@@ -110,7 +110,8 @@ h2 {
     width: 100%;
 }
 
-.card h3 {
+.card h2 {
+    color: inherit;
     font-size: 1em;
     margin: 10px 12px 4px 12px;
 }
@@ -133,7 +134,7 @@ h2 {
     width: 100%;
 }
 
-.link-card h3 {
+.link-card h2 {
     font-size: 1em;
     margin: 10px 12px 4px 12px;
     color: #1e4d2b;
@@ -250,5 +251,17 @@ footer a {
     .footer-col {
         width: 100%;
         margin-bottom: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .link-card {
+        width: 100%;
+        margin-right: 0;
     }
 }
